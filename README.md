@@ -1,4 +1,4 @@
-<h1 align="center">🚀 Java Backend Developer</h1>
+<h1 align="center">Java Backend Developer</h1>
 
 <div align="center">
 
